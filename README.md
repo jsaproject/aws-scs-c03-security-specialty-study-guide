@@ -185,7 +185,7 @@ VPC flow logs published to Amazon S3 in Apache Parquet format with hourly partit
 
 - **Full online study guide & flashcards:** [SCS-C03 Study Guide on PassIT](https://passitstudy.com/en/guides/aws_scs_c03/)
 - **5 more explained exam questions:** [SCS-C03 Free Exam Questions](https://passitstudy.com/en/certifications/aws_scs_c03/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free SCS-C03 mock exam](https://passitstudy.com/en/demo/aws_scs_c03/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free SCS-C03 practice exam](https://passitstudy.com/en/exam/aws_scs_c03/)
 - **Complete bank (1,894 explained questions, 120 flashcards, 55 cheat-sheet cards, 6 guide chapters, €2.99 one-time, no subscription):** [SCS-C03 Certification Pack](https://passitstudy.com/en/certifications/aws_scs_c03/)
 
 ## Disclaimer
